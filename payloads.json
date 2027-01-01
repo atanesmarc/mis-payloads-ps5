@@ -68,30 +68,30 @@
   {
     "name": "PS5Upload",
     "repo": "phantomptr/ps5upload",
-    "filename": "ps5upload-14.0.21.elf",
+    "filename": "ps5upload-14.0.25.elf",
     "asset_pattern": "^ps5upload-[0-9.]+\\.elf$",
-    "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+    "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf",
     "description": "Envia jocs, apps i homebrew a una PS5 jailbroken i gestiona la consola des del PC, mòbil o navegador.",
-    "last_update": "2026-12-31",
-    "version": "v14.0.21",
+    "last_update": "2027-01-01",
+    "version": "v14.0.25",
     "category": "Utilidades y Herramientas",
-    "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4"
+    "checksum": "a44529c230d455c837d1d706c5f3f2ea48ad5a2265906343bb185c9c41b9ec78"
   },
   {
     "name": "PatchDL",
     "repo": "knutwurst/ps5-patchdl",
-    "filename": "patchdl_0.3.20.elf",
+    "filename": "patchdl_0.3.22.elf",
     "asset_pattern": "^patchdl_[0-9.]+\\.elf$",
-    "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
+    "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/patchdl_0.3.22.elf",
     "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-    "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
+    "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/patchdl_0.3.22.elf",
     "description": "Actualitzacions oficials de jocs PS5/PS4 des de qualsevol navegador, amb descàrrega paral·lela i resumible.",
-    "last_update": "2026-12-28",
-    "version": "v0.3.20",
+    "last_update": "2027-01-01",
+    "version": "v0.3.22",
     "category": "Utilidades y Herramientas",
-    "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae"
+    "checksum": "a5948b62e618e790a1dfa50ee8d2cc11f9922ade5d1d5570549c15157c47b22b"
   },
   {
     "name": "BFpilot",
